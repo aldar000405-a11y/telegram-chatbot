@@ -8,11 +8,6 @@ deploy:
   env:
     NODE_ENV: production
     PORT: 3000
-    DATABASE_URL: ${{ secrets.DATABASE_URL }}
-    TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-    WEBHOOK_URL: ${{ secrets.WEBHOOK_URL }}
-
-database:
-  - name: chatbot-db
-    engine: postgres
-    tier: starter
+    DATABASE_URL: "${{ secrets.DATABASE_URL }}"
+    TELEGRAM_BOT_TOKEN: "${{ secrets.TELEGRAM_BOT_TOKEN }}"
+    WEBHOOK_URL: "${{ secrets.WEBHOOK_URL }}"
